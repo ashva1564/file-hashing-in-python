@@ -19,4 +19,4 @@ hashes of files.
 python main.py
 
 ## Author
-Your Name
+Ashwani pal
